@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <title>Email 3 – Academia de Pregadores</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 15px;
+      color: #1a1a1a;
+      background-color: #f4f4f4;
+      line-height: 1.8;
+    }
+    .wrapper {
+      max-width: 620px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 40px 36px;
+    }
+    .logo {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .logo img {
+      max-width: 180px;
+    }
+    h1 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #111;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+    p {
+      font-size: 15px;
+      margin-bottom: 16px;
+      color: #1a1a1a;
+    }
+    .destaque {
+      font-weight: 700;
+      color: #111;
+    }
+    .section-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #111;
+      margin: 28px 0 16px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-left: 4px solid #2e7d32;
+      padding-left: 10px;
+    }
+    /* TÓPICOS EMPILHADOS VERTICALMENTE */
+    .topico {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .topico .emoji {
+      font-size: 18px;
+      min-width: 28px;
+      margin-top: 1px;
+    }
+    .topico .texto {
+      flex: 1;
+    }
+    .topico .texto strong {
+      font-weight: 700;
+      color: #111;
+    }
+    .topico .texto span {
+      color: #444;
+    }
+    /* CTA BUTTON */
+    .cta-wrapper {
+      text-align: center;
+      margin: 32px 0;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #2e7d32;
+      color: #ffffff !important;
+      text-decoration: none;
+      font-family: 'Open Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      padding: 16px 32px;
+      border-radius: 6px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .preco-box {
+      background-color: #f9f9f9;
+      border: 1px solid #e0e0e0;
+      border-left: 4px solid #2e7d32;
+      border-radius: 6px;
+      padding: 20px 24px;
+      margin: 28px 0;
+      font-size: 15px;
+    }
+    .preco-box .preco-principal {
+      font-size: 22px;
+      font-weight: 800;
+      color: #2e7d32;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .urgencia {
+      background-color: #fff8e1;
+      border-left: 4px solid #f9a825;
+      padding: 14px 18px;
+      border-radius: 4px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #5d4037;
+      margin: 24px 0;
+    }
+    .assinatura {
+      margin-top: 36px;
+      font-size: 15px;
+      color: #444;
+    }
+    .assinatura strong {
+      color: #111;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 12px;
+      color: #999;
+      border-top: 1px solid #eee;
+      padding-top: 20px;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #eee;
+      margin: 28px 0;
+    }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="https://repositorio.pagplay.org/cdn/files/imgs/logo_front_academia.png" alt="Academia de Pregadores">
+  </div>
+
+  <!-- ASSUNTO -->
+  <p style="font-size:13px; color:#888; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px;">Email 3 — Autoridade / Professores</p>
+  <h1>*|PRIMEIRO_NOME|*, conheça quem vai caminhar com você</h1>
+
+  <p>Quando você entra na Academia de Pregadores, você não estuda sozinho.</p>
+
+  <p>Você estuda ao lado de homens e mulheres que <span class="destaque">dedicaram a vida inteira a entender, viver e ensinar a Palavra de Deus.</span></p>
+
+  <p>São mais de <span class="destaque">38 professores</span> — pastores, doutores e especialistas reconhecidos na teologia pentecostal brasileira — prontos para caminhar com você nessa jornada.</p>
+
+  <p>Deixa eu te apresentar alguns deles:</p>
+
+  <hr>
+
+  <!-- PROFESSORES -->
+  <div class="section-title">Seus futuros professores</div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Osiel Gomes</strong> — <span>Teologia e Ministério. Um dos maiores nomes do ensino teológico pentecostal no Brasil.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👩‍🏫</span>
+    <span class="texto"><strong>Dra. Nayra Pedrini</strong> — <span>Teologia e Simbologia Bíblica. Especialista em hermenêutica e interpretação profunda das Escrituras.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Elienai Cabral</strong> — <span>Ética e Moral Cristã. Referência nacional em discernimento doutrinário e pregação fundamentada.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. César Moisés</strong> — <span>Teologia Pentecostal. Aulas profundas e espirituais que unem conhecimento bíblico e presença de Deus.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Adriano Mendes</strong> — <span>Pregação Cristã. Vai te ensinar a estruturar e pregar mensagens que realmente alcançam corações.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Napoleão Falcão</strong> — <span>Um dos professores mais experientes da Academia, com décadas de ministério ativo.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Alan Brizotti</strong> — <span>Filosofia da Religião. Vai te ajudar a entender o contexto histórico e cultural da Palavra.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Jamiel Lopes</strong> — <span>Educação Cristã. Especialista em formação de líderes e professores da Palavra.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Carlos Augusto Vailatti</strong> — <span>Culto Cristão e Liturgia. Vai te ensinar a conduzir o culto com reverência e profundidade.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Elizeu Rodrigues</strong> — <span>Um dos pilares da Academia, com vasta experiência ministerial e didática.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Elias Soares</strong> — <span>Professor de teologia prática com foco em aplicação ministerial da Palavra.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👩‍🏫</span>
+    <span class="texto"><strong>Miss. Sara Pavesi</strong> — <span>Professora com foco em missões e vida espiritual, inspirando pregadores a viver o que ensinam.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">👨‍🏫</span>
+    <span class="texto"><strong>Pr. Matheus Soares</strong> — <span>Um dos professores mais jovens e dinâmicos, com linguagem acessível e conteúdo profundo.</span></span>
+  </div>
+
+  <p style="color:#666; font-style:italic; font-size:14px; margin-top:6px;">...e mais 25 professores esperando por você dentro da plataforma.</p>
+
+  <hr>
+
+  <!-- O QUE VOCÊ ACESSA -->
+  <div class="section-title">O que você acessa por R$10/mês</div>
+
+  <div class="topico">
+    <span class="emoji">🎓</span>
+    <span class="texto"><strong>Homilética Prática</strong> — <span>Aprenda a montar sermões com estrutura, profundidade e impacto real.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">🗣️</span>
+    <span class="texto"><strong>Oratória</strong> — <span>Voz, postura, dicção, improvisação e memorização. Destrave para falar com autoridade em qualquer ambiente.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">📖</span>
+    <span class="texto"><strong>Sala Teológica 1, 2, 3 e 4</strong> — <span>Respostas para as perguntas difíceis da Bíblia e temas polêmicos tratados com seriedade.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">✝️</span>
+    <span class="texto"><strong>Teologia da Pregação</strong> — <span>Entenda o que está por trás de cada mensagem e pregue com fundamento sólido.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">🙏</span>
+    <span class="texto"><strong>Deus e as Dores da Alma</strong> — <span>Cuide da sua saúde espiritual e emocional antes de cuidar da congregação.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">📚</span>
+    <span class="texto"><strong>Introdução à Teologia</strong> — <span>O ponto de partida ideal para quem quer construir uma base teológica sólida.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">🏛️</span>
+    <span class="texto"><strong>Seminário Tempo de Esdras 2024</strong> — <span>Conteúdo ao vivo gravado com profundidade ministerial e aplicação prática.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">🎯</span>
+    <span class="texto"><strong>Segredos da Liderança de Paulo</strong> — <span>Aprenda com o maior líder do Novo Testamento como exercer autoridade com humildade.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">✅</span>
+    <span class="texto"><strong>Certificados reconhecidos</strong> — <span>Emitidos digitalmente na plataforma ao concluir cada curso.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">💬</span>
+    <span class="texto"><strong>Grupo VIP no WhatsApp</strong> — <span>Comunidade exclusiva de alunos para troca, crescimento e conexão ministerial.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">📱</span>
+    <span class="texto"><strong>Acesso pelo celular, computador ou Smart TV</strong> — <span>Estude onde e quando quiser, no seu ritmo.</span></span>
+  </div>
+
+  <div class="topico">
+    <span class="emoji">🔄</span>
+    <span class="texto"><strong>Novos lançamentos frequentes</strong> — <span>A plataforma cresce com você. Novos cursos são adicionados regularmente sem custo extra.</span></span>
+  </div>
+
+  <hr>
+
+  <!-- PREÇO -->
+  <div class="preco-box">
+    <span class="preco-principal">R$10,00 por mês</span>
+    Acesso a tudo isso por <strong>menos de R$0,33 por dia.</strong><br>
+    Menos do que qualquer coisa que você consome e descarta.<br>
+    Investido no que vai durar para sempre: <strong>o seu ministério.</strong>
+  </div>
+
+  <!-- URGÊNCIA -->
+  <div class="urgencia">
+    ⚠️ Essa condição especial não é permanente. Quando encerrar, encerrou.
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-wrapper">
+    <a href="https://ensino.academiadepregadores.org" class="cta-button">
+      👇 QUERO ESTUDAR COM ESSES PROFESSORES POR R$10/MÊS
+    </a>
+  </div>
+
+  <p>Não é um curso qualquer da internet.</p>
+  <p>É a <span class="destaque">maior plataforma de Teologia do Brasil</span> — com mais de 11 anos formando pregadores, pastores e líderes em todo o país.</p>
+  <p><em>*|PRIMEIRO_NOME|*</em>, esses professores já estão dentro. Falta só você.</p>
+
+  <!-- CTA FINAL -->
+  <div class="cta-wrapper">
+    <a href="https://ensino.academiadepregadores.org" class="cta-button">
+      COMEÇAR AGORA POR R$10/MÊS →
+    </a>
+  </div>
+
+  <hr>
+
+  <!-- ASSINATURA -->
+  <div class="assinatura">
+    <p>Atenciosamente,</p>
+    <p><strong>Eli Camargo — CEO</strong><br>
+    Academia de Pregadores<br>
+    <em>A maior plataforma de Teologia do Brasil</em><br>
+    #somostodospregadores</p>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <p>Enviado por Academia de Pregadores</p>
+    <p style="margin-top:6px;">Caso não queira mais receber estes e-mails, <a href="#" style="color:#999;">cancele sua inscrição</a>.</p>
+  </div>
+
+</div>
+</body>
+</html>
